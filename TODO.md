@@ -1,4 +1,25 @@
 - Detected block filtering inside detector
+- Eliminate duplicated blocks - if one is completely inside another it should be ignored:
+  Example:
+  ```
+  REMOVED FILE:
+  1: 11111111111111111111111111
+  2: 22222222222222222222222222
+  3: 33333333333333333333333333
+  4: 11111111111111111111111111
+  5: 22222222222222222222222222
+  6: 33333333333333333333333333
+  ADDED FILE
+  1: 11111111111111111111111111
+  2: 22222222222222222222222222
+  3: 33333333333333333333333333
+  4: 11111111111111111111111111
+  5: 22222222222222222222222222
+  6: 33333333333333333333333333
+  ```
+  It should detect that removed lines 1-3 are duplicated by added lines 4-6 and ignore them becase it is completely
+  inside larger detected block.
+
 - How to show multiple overlapping blocks - example PR: 
   https://github.com/StarfishStorage/starfish/pull/5313/files
 - Block side by side comparison?

@@ -1,3 +1,4 @@
+- Correctly expand large blocks
 - Eliminate duplicated blocks - if one is completely inside another it should be ignored:
   Example:
   ```

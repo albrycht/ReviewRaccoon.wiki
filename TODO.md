@@ -1,4 +1,4 @@
-- Correctly expand large blocks
+- mark indetation change with ⎵ sign
 - Eliminate duplicated blocks - if one is completely inside another it should be ignored:
   Example:
   ```

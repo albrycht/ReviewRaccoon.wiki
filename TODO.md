@@ -1,4 +1,3 @@
-- mark indetation change with ⎵ sign
 - Eliminate duplicated blocks - if one is completely inside another it should be ignored:
   Example:
   ```
@@ -26,7 +25,8 @@
 - Adding or removing empty line (or only whitespaces) do not breaks matching blocks
 - How to link multiple overlapping blocks
 - highlight indetation change
-  - how to show removed spaces?
-- Find not only exact matches by using FuzzySet https://github.com/Glench/fuzzyset.js
-  - highlight changes with jsdiff tool https://github.com/kpdecker/jsdiff
+  - use better diff options like diff_cleanupSemantic
 
+Used external libraries:
+  - Fuzzyset: https://github.com/Glench/fuzzyset.js
+  - diff_match_patch: https://github.com/google/diff-match-patch

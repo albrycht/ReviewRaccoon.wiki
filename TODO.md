@@ -1,3 +1,4 @@
+- whitespace line breaks matching block
 - do not break block because of indetation change - calculate most common indentation for block and then show diff
 - Eliminate duplicated blocks - if one is completely inside another it should be ignored:
   Example:

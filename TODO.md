@@ -28,6 +28,7 @@
 - How to link multiple overlapping blocks
 - highlight indetation change
   - use better diff options like diff_cleanupSemantic
+- highlight should not break code key words highlight
 
 Used external libraries:
   - Fuzzyset: https://github.com/Glench/fuzzyset.js

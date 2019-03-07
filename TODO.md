@@ -23,6 +23,7 @@
 
 - How to show multiple overlapping blocks - example PR: 
   https://github.com/StarfishStorage/starfish/pull/5313/files
+  https://github.com/StarfishStorage/starfish/pull/5351/files
 - Block side by side comparison?
 - Adding or removing empty line (or only whitespaces) do not breaks matching blocks
 - How to link multiple overlapping blocks
@@ -69,6 +70,8 @@ Added:
             """
 ```
 It should detect 1 block instead of 2 blocks
+
+
 
 Used external libraries:
   - Fuzzyset: https://github.com/Glench/fuzzyset.js

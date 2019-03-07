@@ -1,4 +1,4 @@
-- whitespace line breaks matching block
+- calculate average block matching - filter matching block with average smaller then 0.8 (value to adjust)
 - do not break block because of indetation change - calculate most common indentation for block and then show diff
 - Eliminate duplicated blocks - if one is completely inside another it should be ignored:
   Example:

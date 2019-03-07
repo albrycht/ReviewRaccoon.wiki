@@ -29,6 +29,46 @@
 - highlight indetation change
   - use better diff options like diff_cleanupSemantic
 - highlight should not break code key words highlight
+- join nearby blocks if they are separated by 1 or 2 lines. Example:
+Removed:
+```
+        CREATE TEMP TABLE IF NOT EXISTS dir_history_with_all_tags_table_name ON COMMIT DROP AS (	
+            SELECT DISTINCT dir.id,	
+            dir.path,	
+            dir.depth,	
+            array_agg(CASE WHEN tag_namespace.name = '' THEN '' ELSE tag_namespace.name || ':' END || tag_name.name)	
+                AS explicit_tags	
+        FROM sf.dir_history AS dir	
+            JOIN sf.tag_value AS tag ON fs_entry_id = dir.id	
+            JOIN sf.tag_name AS tag_name ON tag.name_id = tag_name.id	
+            JOIN sf.tag_namespace AS tag_namespace ON tag_name.namespace_id = tag_namespace.id	
+        WHERE dir.volume_id = :volume_id	
+            AND tag.name_id IN ({tag_subquery})	
+            AND tag.volume_id = dir.volume_id	
+        GROUP BY dir.history_id	
+        );	
+    """
+```
+Added:
+```
+                CREATE TEMP TABLE IF NOT EXISTS dir_history_with_all_tags ON COMMIT DROP AS (
+                    SELECT DISTINCT dir.id,
+                    dir.path,
+                    dir.depth,
+                    array_agg(CASE WHEN tag_namespace.name = '' THEN '' ELSE tag_namespace.name || ':' END || tag_name.name)
+                        AS explicit_tags
+                FROM sf.dir_history AS dir
+                    JOIN sf.tag_value AS tag ON fs_entry_id = dir.id
+                    JOIN sf.tag_name AS tag_name ON tag.name_id = tag_name.id
+                    JOIN sf.tag_namespace AS tag_namespace ON tag_name.namespace_id = tag_namespace.id
+                WHERE dir.volume_id = :volume_id
+                    AND tag.name_id IN (SELECT * FROM {_TAG_NAMESPACES_AND_NAMES_TO_IDS_TABLE_NAME})
+                    AND tag.volume_id = dir.volume_id
+                GROUP BY dir.history_id
+                );
+            """
+```
+It should detect 1 block instead of 2 blocks
 
 Used external libraries:
   - Fuzzyset: https://github.com/Glench/fuzzyset.js

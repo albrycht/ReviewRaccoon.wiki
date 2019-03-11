@@ -1,3 +1,4 @@
+- remove white line from beginning and end of matching block
 - calculate average block matching - filter matching block with average smaller then 0.8 (value to adjust)
   Lines with only whitespaces should be ignored. Maybe number of characters in line should matter?
 - do not break block because of indetation change - calculate most common indentation for block and then show diff

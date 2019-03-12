@@ -1,4 +1,4 @@
-- remove white line from beginning and end of matching block
+- remove white line from end of matching block
 - marge nearby block before filtering example:
 
 REMOVED:

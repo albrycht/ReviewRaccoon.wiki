@@ -1,6 +1,32 @@
 - remove white line from beginning and end of matching block
-- calculate average block matching - filter matching block with average smaller then 0.8 (value to adjust)
-  Lines with only whitespaces should be ignored. Maybe number of characters in line should matter?
+- marge nearby block before filtering example:
+
+REMOVED:
+  ```
+    def simulate_stop_service(self, service):
+        with MeasureTime(f"deactivating {service}"), silence_http_debug():
+            logger.info(f"deactivating {service}")
+            self._activated_services.discard(service)
+            self.get_api(service).deactivate(retrier=NOOP_RETRIER)
+
+    def simulate_start_service(self, service):
+        with MeasureTime(f"activating {service}"), silence_http_debug():
+            logger.info(f"activating {service}")
+            self._activated_services.add(service)
+            self.get_api(service).activate(retrier=NOOP_RETRIER)
+  ```
+ADDED:
+  ```
+    def simulate_stop_service(self, service_name):
+        with MeasureTime(f"deactivating {service_name}"), silence_http_debug():
+            self._activated_services.discard(service_name)
+            self.sf.deactivate_service(service_name)
+
+    def simulate_start_service(self, service_name):
+        with MeasureTime(f"activating {service_name}"), silence_http_debug():
+            self._activated_services.add(service_name)
+            self.sf.activate_service(service_name)
+  ```
 - do not break block because of indetation change - calculate most common indentation for block and then show diff
 - Eliminate duplicated blocks - if one is completely inside another it should be ignored:
   Example:
@@ -23,7 +49,7 @@
   It should detect that removed lines 1-3 are duplicated by added lines 4-6 and ignore them becase it is completely
   inside larger detected block.
 
-- How to show multiple overlapping blocks - example PR: 
+- How to show multiple overlapping blocks (different changed for each block) - example PR: 
   https://github.com/StarfishStorage/starfish/pull/5313/files
   https://github.com/StarfishStorage/starfish/pull/5351/files
 - Block side by side comparison?

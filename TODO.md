@@ -50,8 +50,10 @@ ADDED:
   inside larger detected block.
 
 - How to show multiple overlapping blocks (different changed for each block) - example PR: 
+  https://github.com/StarfishStorage/starfish/pull/5305/files
   https://github.com/StarfishStorage/starfish/pull/5313/files
   https://github.com/StarfishStorage/starfish/pull/5351/files
+  https://github.com/StarfishStorage/starfish/pull/5360/files
 - Block side by side comparison?
 - Adding or removing empty line (or only whitespaces) do not breaks matching blocks
 - How to link multiple overlapping blocks

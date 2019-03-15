@@ -1,4 +1,3 @@
-- remove white line from end of matching block
 - marge nearby block before filtering example:
 
 REMOVED:

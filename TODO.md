@@ -99,8 +99,11 @@ Added:
                 );
             """
 ```
+
+- After clicking on some block (so url contains #detected-block...) expanding additional code jumps back to clicked block
 It should detect 1 block instead of 2 blocks
 - Work in Github Unified mode (not split mode)
+
 
 
 

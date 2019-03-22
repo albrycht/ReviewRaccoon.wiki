@@ -27,37 +27,13 @@ ADDED:
             self.sf.activate_service(service_name)
   ```
 - do not break block because of indetation change - calculate most common indentation for block and then show diff
-- Eliminate duplicated blocks - if one is completely inside another it should be ignored:
-  Example:
-  ```
-  REMOVED FILE:
-  1: 11111111111111111111111111
-  2: 22222222222222222222222222
-  3: 33333333333333333333333333
-  4: 11111111111111111111111111
-  5: 22222222222222222222222222
-  6: 33333333333333333333333333
-  ADDED FILE
-  1: 11111111111111111111111111
-  2: 22222222222222222222222222
-  3: 33333333333333333333333333
-  4: 11111111111111111111111111
-  5: 22222222222222222222222222
-  6: 33333333333333333333333333
-  ```
-  It should detect that removed lines 1-3 are duplicated by added lines 4-6 and ignore them becase it is completely
-  inside larger detected block.
-
 - How to show multiple overlapping blocks (different changed for each block) - example PR: 
   https://github.com/StarfishStorage/starfish/pull/5305/files
   https://github.com/StarfishStorage/starfish/pull/5313/files
   https://github.com/StarfishStorage/starfish/pull/5351/files
   https://github.com/StarfishStorage/starfish/pull/5360/files
 - Block side by side comparison?
-- Adding or removing empty line (or only whitespaces) do not breaks matching blocks
-- How to link multiple overlapping blocks
-- highlight indetation change
-  - use better diff options like diff_cleanupSemantic
+- How to highlight changes for overlapping blocks?
 - highlight should not break code key words highlight
 - join nearby blocks if they are separated by 1 or 2 lines. Example:
 Removed:
@@ -100,10 +76,7 @@ Added:
 ```
 
 - After clicking on some block (so url contains #detected-block...) expanding additional code jumps back to clicked block
-It should detect 1 block instead of 2 blocks
 - Work in Github Unified mode (not split mode)
-
-
 
 
 Used external libraries:

@@ -74,8 +74,6 @@ Added:
                 );
             """
 ```
-
-- After clicking on some block (so url contains #detected-block...) expanding additional code jumps back to clicked block
 - Work in Github Unified mode (not split mode)
 
 

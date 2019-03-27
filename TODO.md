@@ -26,12 +26,7 @@ ADDED:
             self._activated_services.add(service_name)
             self.sf.activate_service(service_name)
   ```
-- do not break block because of indetation change - calculate most common indentation for block and then show diff
-- How to show multiple overlapping blocks (different changed for each block) - example PR: 
-  https://github.com/StarfishStorage/starfish/pull/5305/files
-  https://github.com/StarfishStorage/starfish/pull/5313/files
-  https://github.com/StarfishStorage/starfish/pull/5351/files
-  https://github.com/StarfishStorage/starfish/pull/5360/files
+- do not break block because of indentation change - calculate most common indentation for block and then show diff
 - Block side by side comparison?
 - How to highlight changes for overlapping blocks?
 - highlight should not break code key words highlight
@@ -76,6 +71,12 @@ Added:
 ```
 - Work in Github Unified mode (not split mode)
 
+Interesting PullRequests:
+- https://github.com/StarfishStorage/starfish/pull/5423/files
+- https://github.com/StarfishStorage/starfish/pull/5305/files
+- https://github.com/StarfishStorage/starfish/pull/5313/files
+- https://github.com/StarfishStorage/starfish/pull/5351/files
+- https://github.com/StarfishStorage/starfish/pull/5360/files
 
 Used external libraries:
   - Fuzzyset: https://github.com/Glench/fuzzyset.js

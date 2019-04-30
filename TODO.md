@@ -1,3 +1,5 @@
+- https://github.com/StarfishStorage/starfish/pull/5588/files
+  why line `job_singleton = f"""ARRAY[json_build_object(` is not in detected block?
 - https://github.com/StarfishStorage/starfish/pull/5577/commits/fb4e96735fbbef974f34cab6705254754d279577
   look for """ changed to """, in  wait_for_column() method  => why this line is not in moved block?
 - changes which were shown next to each other should have maching priority:

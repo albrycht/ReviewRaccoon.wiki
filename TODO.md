@@ -1,3 +1,4 @@
+- https://github.com/StarfishStorage/starfish/pull/6050/files - stress test - 32K zmienionych linii
 - https://github.com/StarfishStorage/starfish/pull/5698 - detects blocks but do not show them
 - https://github.com/StarfishStorage/starfish/pull/5588/files
   why line `job_singleton = f"""ARRAY[json_build_object(` is not in detected block?

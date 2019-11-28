@@ -7,7 +7,8 @@
   look for """ changed to """, in  wait_for_column() method  => why this line is not in moved block?
 - changes which were shown next to each other should have maching priority:
 ![](http://students.mimuw.edu.pl/~ma248357/neighbours_priority.png)
-(image from https://github.com/StarfishStorage/starfish/pull/5423/files)
+(Examples: image from https://github.com/StarfishStorage/starfish/pull/5423/files    
+Second example: https://github.com/StarfishStorage/starfish/pull/6475/files )
 
 - marge nearby block before filtering example:
 

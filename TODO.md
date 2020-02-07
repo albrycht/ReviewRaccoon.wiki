@@ -1,3 +1,4 @@
+- Reviewing XML or HTML does not work - https://github.com/StarfishStorage/sf-packaging/pull/517/files
 - https://github.com/StarfishStorage/starfish/pull/6050/files - stress test - 32K zmienionych linii
 - https://github.com/StarfishStorage/starfish/pull/5698 - detects blocks but do not show them
 - https://github.com/StarfishStorage/starfish/pull/5588/files

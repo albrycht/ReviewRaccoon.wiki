@@ -1,3 +1,4 @@
+- IDEA: remove all whitespaces from lines in single block and then start comparing - in theory it would detect splitting line into multiple lines
 - Why code:
 ```
         self.verify_query(['--iname', 'TEST'], ['TEST', 'test', 'TeSt', 'tEsT'])	

@@ -1,3 +1,6 @@
+- Good example for detecting new line: https://github.com/firebase/quickstart-js/pull/385/files
+   Part with: `<script src="/__/firebase/6.5.0/firebase-app.js"></script>`
+
 - IDEA: remove all whitespaces from lines in single block and then start comparing - in theory it would detect splitting line into multiple lines
 - Why code:
 ```

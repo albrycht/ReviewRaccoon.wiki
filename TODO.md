@@ -2,6 +2,7 @@
    Part with: `<script src="/__/firebase/6.5.0/firebase-app.js"></script>`
 
 - IDEA: remove all whitespaces from lines in single block and then start comparing - in theory it would detect splitting line into multiple lines
+Nice example where it could work: https://github.com/StarfishStorage/starfish/pull/6917/files
 - Why code:
 ```
         self.verify_query(['--iname', 'TEST'], ['TEST', 'test', 'TeSt', 'tEsT'])	

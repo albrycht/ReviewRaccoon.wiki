@@ -12,7 +12,6 @@ Nice example where it could work: https://github.com/StarfishStorage/starfish/pu
  wasn't detected as moved block in https://github.com/StarfishStorage/starfish/pull/6746/files
 - Reviewing XML or HTML does not work - https://github.com/StarfishStorage/sf-packaging/pull/517/files [FIXED]
 - https://github.com/StarfishStorage/starfish/pull/6050/files - stress test - 32K zmienionych linii
-- https://github.com/StarfishStorage/starfish/pull/5698 - detects blocks but do not show them
 - https://github.com/StarfishStorage/starfish/pull/5588/files
   why line `job_singleton = f"""ARRAY[json_build_object(` is not in detected block?
   Explained: indentation changed - see point `do not break block because of indentation change`

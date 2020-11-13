@@ -106,5 +106,4 @@ Interesting PullRequests:
 - https://github.com/StarfishStorage/starfish/pull/6746/files - many duplicated and overlapping blocks
 
 Used external libraries:
-  - Fuzzyset: https://github.com/Glench/fuzzyset.js
   - diff_match_patch: https://github.com/google/diff-match-patch

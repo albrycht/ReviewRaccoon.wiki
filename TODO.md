@@ -1,3 +1,4 @@
+- plusik się chowa (on Firefox at least: https://starfishstorage.slack.com/archives/CQUPY3TMF/p1643027955236800?thread_ts=1643027922.236400&cid=CQUPY3TMF)
 - Good example for detecting new line: https://github.com/firebase/quickstart-js/pull/385/files
    Part with: `<script src="/__/firebase/6.5.0/firebase-app.js"></script>`
 

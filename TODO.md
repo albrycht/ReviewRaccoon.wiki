@@ -1,5 +1,5 @@
 ## obczaić projekty:
-- difftastic - https://github.com/Wilfred/difftastic  - można by wygrywać refactor który nic nie zmienia
+- difftastic - https://github.com/Wilfred/difftastic  - można by wykrywać refactor który nic nie zmienia
 - https://www.plasticscm.com/features/xmerge - umie robić : > Moved code detection
 > Xdiff identifies fragments of code that have been moved and link them to ease navigation. Xdiff uses a similarity algorithm that identifies fragments of code that have been modified within a user-specified threshold. Even if the code was moved and then changed, Xdiff still detects it as the same block of code.
 
@@ -8,6 +8,7 @@
  - https://github.com/ymattw/ydiff
 
 ## Problemy:
+- HTML injection: https://github.com/StarfishStorage/starfish/pull/11514
 - plusik się chowa (on Firefox at least: https://starfishstorage.slack.com/archives/CQUPY3TMF/p1643027955236800?thread_ts=1643027922.236400&cid=CQUPY3TMF)
 - Good example for detecting new line: https://github.com/firebase/quickstart-js/pull/385/files
    Part with: `<script src="/__/firebase/6.5.0/firebase-app.js"></script>`

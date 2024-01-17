@@ -8,6 +8,7 @@
  - https://github.com/ymattw/ydiff
 
 ## Problemy:
+- mógłby wybierać lepsze bloki: https://github.com/StarfishStorage/starfish/pull/13156/commits/70fed52220f0b2473452c7c6d92aef47d120fcfa
 - kiepsko wykrywa usunięcie context managera (plik agent/src/sfcopy/win_copy.py): https://github.com/StarfishStorage/starfish/pull/11828/files
 - HTML injection: https://github.com/StarfishStorage/starfish/pull/11514
 - plusik się chowa (on Firefox at least: https://starfishstorage.slack.com/archives/CQUPY3TMF/p1643027955236800?thread_ts=1643027922.236400&cid=CQUPY3TMF)

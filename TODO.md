@@ -8,6 +8,7 @@
  - https://github.com/ymattw/ydiff
 
 ## Problemy:
+- dużo za dużo bloków pokazuje tutaj: https://github.com/StarfishStorage/starfish/pull/13515/files
 - mógłby wybierać lepsze bloki: https://github.com/StarfishStorage/starfish/pull/13156/commits/70fed52220f0b2473452c7c6d92aef47d120fcfa
 - kiepsko wykrywa usunięcie context managera (plik agent/src/sfcopy/win_copy.py): https://github.com/StarfishStorage/starfish/pull/11828/files
 - HTML injection: https://github.com/StarfishStorage/starfish/pull/11514

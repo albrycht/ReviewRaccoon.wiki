@@ -8,6 +8,7 @@
  - https://github.com/ymattw/ydiff
 
 ## Problemy:
+- Dobry przykład na wybór lepszego bloku do pokazania: https://github.com/StarfishStorage/starfish/pull/17808/files
 - Tu jest masakra: https://github.com/StarfishStorage/starfish/pull/7774 -> linia: `COALESCE((COALESCE(sf.calculated_aggrs.rec_aggrs, subdir.rec_aggrs)->>'dirs')::BIGINT, 0) AS r`
 - dużo za dużo bloków pokazuje tutaj: https://github.com/StarfishStorage/starfish/pull/13515/files I tutaj: https://github.com/StarfishStorage/starfish/pull/14420/files
 - mógłby wybierać lepsze bloki: https://github.com/StarfishStorage/starfish/pull/13156/commits/70fed52220f0b2473452c7c6d92aef47d120fcfa

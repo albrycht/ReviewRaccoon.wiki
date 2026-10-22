@@ -8,6 +8,8 @@
  - https://github.com/ymattw/ydiff
 
 ## Problemy:
+- Podmiana fragmentu kodu na inny! https://github.com/StarfishStorage/starfish/pull/20044/changes/7af6b4831c87e29ec437c0f876c470b7b3ebde15
+  linie 675
 - Złe bloki na starym kodzie: https://github.com/StarfishStorage/starfish/pull/18258/commits/b1ef43d27ea6611c6e40373a296b637a827cb369
 - Dobry przykład na wybór lepszego bloku do pokazania: https://github.com/StarfishStorage/starfish/pull/17808/files
 - Tu jest masakra: https://github.com/StarfishStorage/starfish/pull/7774 -> linia: `COALESCE((COALESCE(sf.calculated_aggrs.rec_aggrs, subdir.rec_aggrs)->>'dirs')::BIGINT, 0) AS r`

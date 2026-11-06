@@ -8,7 +8,7 @@
  - https://github.com/ymattw/ydiff
 
 ## Problemy:
-- Bardzo dużo wykrytych bloków dla min block lines = 2
+- Bardzo dużo wykrytych bloków dla min block lines = 2 https://github.com/StarfishStorage/ansible/pull/1552/changes
 - Podmiana fragmentu kodu na inny! https://github.com/StarfishStorage/starfish/pull/20044/changes/7af6b4831c87e29ec437c0f876c470b7b3ebde15
   linie 675
 - Złe bloki na starym kodzie: https://github.com/StarfishStorage/starfish/pull/18258/commits/b1ef43d27ea6611c6e40373a296b637a827cb369
